@@ -1,20 +1,20 @@
 {
-  "name": "deepanalyze",
-  "package": "deepanalyze",
-  "version": "1.0.0",
-  "title": "مكتبة deepanalyze — مكتبة deepanalyze للغة APL للغة APL",
-  "description": "مكتبة deepanalyze للغة APL. كلمات عربية للغة APL تلف حزمة deepanalyze.",
-  "entry": "deepanalyze_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "deepanalyze"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "deepanalyze"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-deepanalyze"
+ "name": "deepanalyze",
+ "package": "deepanalyze",
+ "version": "1.0.0",
+ "title": "مكتبة deepanalyze للغة APL",
+ "description": "مكتبة deepanalyze للغة APL. كلمات عربية للغة APL تلف حزمة deepanalyze.",
+ "entry": "deepanalyze_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "deepanalyze"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "deepanalyze"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-deepanalyze"
 }
