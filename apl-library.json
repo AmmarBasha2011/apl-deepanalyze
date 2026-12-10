@@ -3,7 +3,7 @@
  "package": "deepanalyze",
  "version": "1.0.0",
  "title": "مكتبة deepanalyze للغة APL",
- "description": "مكتبة deepanalyze للغة APL. كلمات عربية للغة APL تلف حزمة deepanalyze.",
+ "description": "تحليل عميق داخل JupyterLab بأسماء عربية: بناء توجيهات الوكيل وتحميلها.",
  "entry": "deepanalyze_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
